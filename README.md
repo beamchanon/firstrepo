@@ -1,0 +1,2 @@
+# firstrepo
+professionlal computer intern
